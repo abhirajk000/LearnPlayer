@@ -1,0 +1,276 @@
+{
+  "schema": "learnplayer-course/v1",
+  "id": "namaste-react",
+  "title": "Namaste React",
+  "description": "Namaste React — local course manifest for LearnPlayer. Rename this file freely; paths are relative to the course folder.",
+  "root": ".",
+  "modules": [
+    {
+      "name": "Episodes",
+      "lessons": [
+        {
+          "id": "episode-01-inception",
+          "title": "E 01 - Inception",
+          "video": "E 01 - Inception.mp4",
+          "resources": [
+            {
+              "name": "Assignment",
+              "path": "Namaste React All Asssigments/Episode 01 - Inception/Assignment.md"
+            },
+            {
+              "name": "Theory",
+              "path": "Namaste React All Asssigments/Episode 01 - Inception/Theory/Episode 01 - Theory.md"
+            }
+          ]
+        },
+        {
+          "id": "episode-02-igniting-our-app",
+          "title": "E 02 - Igniting our App",
+          "video": "E 02 - Igniting our App.mp4",
+          "resources": [
+            {
+              "name": "Assignment",
+              "path": "Namaste React All Asssigments/Episode 02 - Igniting Our App/Assignment.md"
+            },
+            {
+              "name": "Theory",
+              "path": "Namaste React All Asssigments/Episode 02 - Igniting Our App/Theory/Episode 02 - Theory.md"
+            }
+          ]
+        },
+        {
+          "id": "episode-03-laying-the-foundation",
+          "title": "E 03 - Laying the foundation",
+          "video": "E 03 - Laying the foundation.mp4",
+          "resources": [
+            {
+              "name": "Assignment",
+              "path": "Namaste React All Asssigments/Episode 03 - Laying the Foundation/Assignment.md"
+            },
+            {
+              "name": "Theory",
+              "path": "Namaste React All Asssigments/Episode 03 - Laying the Foundation/Theory/Episode 03 - Theory.md"
+            }
+          ]
+        },
+        {
+          "id": "episode-04-talk-is-cheap-show-me-the-code",
+          "title": "E 04 - Talk is cheap, show me the code!",
+          "video": "E 04 - Talk is cheap, show me the code!.mp4",
+          "resources": [
+            {
+              "name": "Assignment",
+              "path": "Namaste React All Asssigments/Episode 04 - Talk is cheap, show me the code!/Assignment.md"
+            },
+            {
+              "name": "Theory",
+              "path": "Namaste React All Asssigments/Episode 04 - Talk is cheap, show me the code!/Theory/Episode 04 - Theory.md"
+            }
+          ]
+        },
+        {
+          "id": "episode-05-let-s-get-hooked",
+          "title": "E 05 - Let's get Hooked",
+          "video": "E 05 - Let's get Hooked.mp4",
+          "resources": [
+            {
+              "name": "Assignment",
+              "path": "Namaste React All Asssigments/Episode 05 - Let's get Hooked/Assignment.md"
+            },
+            {
+              "name": "Theory",
+              "path": "Namaste React All Asssigments/Episode 05 - Let's get Hooked/Theory/Episode 05 - Theory.md"
+            }
+          ]
+        },
+        {
+          "id": "episode-06-exploring-the-world",
+          "title": "E 06 - Exploring the world",
+          "video": "E 06 - Exploring the world.mp4",
+          "resources": [
+            {
+              "name": "Assignment",
+              "path": "Namaste React All Asssigments/Episode 06 - Exploring The World/Assignment.md"
+            },
+            {
+              "name": "Theory",
+              "path": "Namaste React All Asssigments/Episode 06 - Exploring The World/Theory/Episode 06 - Theory.md"
+            }
+          ]
+        },
+        {
+          "id": "episode-6-1-swiggy-api-issue-resolved",
+          "title": "E 6.1 - Swiggy API Issue Resolved",
+          "video": "E 6.1 - Swiggy API  Issue Resolved.mp4"
+        },
+        {
+          "id": "episode-6-2-cors-plugin-issue-solved",
+          "title": "E 6.2 - CORS Plugin Issue solved",
+          "video": "E 6.2 - CORS Plugin Issue solved.mp4"
+        },
+        {
+          "id": "episode-07-finding-the-path",
+          "title": "E 07 - Finding the path",
+          "video": "E 07 - Finding the path.mp4",
+          "resources": [
+            {
+              "name": "Assignment",
+              "path": "Namaste React All Asssigments/Episode 07 - Finding the Path/Assignment.md"
+            },
+            {
+              "name": "Theory",
+              "path": "Namaste React All Asssigments/Episode 07 - Finding the Path/Theory/Episode 07 - Theory.md"
+            }
+          ]
+        },
+        {
+          "id": "episode-08-let-s-get-classy",
+          "title": "E 08 - Let's get Classy",
+          "video": "E 08 - Let's get Classy.mp4",
+          "resources": [
+            {
+              "name": "Theory",
+              "path": "Namaste React All Asssigments/Episode 08 - Let's Get Classy/Theory/Episode 08 - Theory.md"
+            }
+          ]
+        },
+        {
+          "id": "episode-09-optimising-our-app",
+          "title": "E 09 - Optimising our App",
+          "video": "E 09 - Optimising our App.mp4",
+          "resources": [
+            {
+              "name": "Assignment",
+              "path": "Namaste React All Asssigments/Episode 09 - Optimising Our App/Assignment.md"
+            },
+            {
+              "name": "Theory",
+              "path": "Namaste React All Asssigments/Episode 09 - Optimising Our App/Theory/Episode 09 - Theory.md"
+            }
+          ]
+        },
+        {
+          "id": "episode-10-jo-dikhta-hai-vo-bikta-hai",
+          "title": "E 10 - Jo dikhta hai, vo bikta hai",
+          "video": "E 10 - Jo dikhta hai, vo bikta hai.mp4",
+          "resources": [
+            {
+              "name": "Assignment",
+              "path": "Namaste React All Asssigments/Episode 10 - Jo dikhta hai, vo bikta hai/Assignment.md"
+            },
+            {
+              "name": "Theory",
+              "path": "Namaste React All Asssigments/Episode 10 - Jo dikhta hai, vo bikta hai/Theory/Episode - 10 Theory.md"
+            }
+          ]
+        },
+        {
+          "id": "episode-11-data-is-the-new-oil",
+          "title": "E 11 - Data is the new Oil",
+          "video": "E 11 - Data is the new Oil.mp4",
+          "resources": [
+            {
+              "name": "Assignment",
+              "path": "Namaste React All Asssigments/Episode 11 - Data is the new oil/Assignment.md"
+            },
+            {
+              "name": "Theory",
+              "path": "Namaste React All Asssigments/Episode 11 - Data is the new oil/Theory/Episode 11 - Thoery.md"
+            }
+          ]
+        },
+        {
+          "id": "episode-12-let-s-build-our-store",
+          "title": "E 12 - Let's build our store",
+          "video": "E 12 - Let's build our store.mp4",
+          "resources": [
+            {
+              "name": "Assignment",
+              "path": "Namaste React All Asssigments/Episode 12 - Let's Build Our Store/Assignment.md"
+            },
+            {
+              "name": "Theory",
+              "path": "Namaste React All Asssigments/Episode 12 - Let's Build Our Store/Theory/Episode 12 - Theory.md"
+            }
+          ]
+        },
+        {
+          "id": "episode-13-time-for-the-test",
+          "title": "E 13 - Time for the test",
+          "video": "E 13 - Time for the test.mp4",
+          "resources": [
+            {
+              "name": "Assignment",
+              "path": "Namaste React All Asssigments/Episode 13 - Time for the Test/Assignment.md"
+            },
+            {
+              "name": "Theory",
+              "path": "Namaste React All Asssigments/Episode 13 - Time for the Test/Theory/Episode 13 - Theory.md"
+            }
+          ]
+        },
+        {
+          "id": "episode-14-netflixgpt-the-beginning",
+          "title": "E 14 - NetflixGPT - The Beginning",
+          "video": "E 14 - NetflixGPT - The Beginning.mp4"
+        },
+        {
+          "id": "episode-15-netflixgpt-building-the-core",
+          "title": "E 15 - NetflixGPT - Building the Core",
+          "video": "E 15 - NetflixGPT - Building the Core.mp4"
+        },
+        {
+          "id": "episode-16-netflixgpt-wrapping-up",
+          "title": "E 16 - NetflixGPT - Wrapping up",
+          "video": "E 16 - NetflixGPT - Wrapping up.mp4"
+        }
+      ]
+    },
+    {
+      "name": "Extra",
+      "lessons": [
+        {
+          "id": "extra-1-machine-coding-interview-and-building-youtub",
+          "title": "Extra - 1. Machine Coding Interview and Building YouTub",
+          "video": "Extra - 1.  Machine Coding Interview and Building YouTub.mp4"
+        },
+        {
+          "id": "extra-2-advance-features-in-youtube-project",
+          "title": "Extra - 2. Advance features in YouTube project",
+          "video": "Extra - 2. Advance features in YouTube project.mp4"
+        },
+        {
+          "id": "extra-3-wrapping-up-youtube-project",
+          "title": "Extra - 3. Wrapping up YouTube Project",
+          "video": "Extra - 3. Wrapping up YouTube Project.mp4"
+        }
+      ]
+    },
+    {
+      "name": "Optional",
+      "lessons": [
+        {
+          "id": "optional-bonus-3-resume-interview-and-salary-negotiation",
+          "title": "Optional BONUS_3_RESUME,INTERVIEW_AND_SALARY_NEGOTIATION",
+          "video": "Optional BONUS_3_RESUME,INTERVIEW_AND_SALARY_NEGOTIATION.mp4"
+        },
+        {
+          "id": "optional-session-2-linkedin",
+          "title": "Optional SESSION -2 - LINKEDIN",
+          "video": "Optional SESSION -2 - LINKEDIN.mp4"
+        },
+        {
+          "id": "optional-session-1-personal-branding",
+          "title": "Optional Session 1 - Personal Branding",
+          "video": "Optional Session 1 - Personal Branding.mp4"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "name": "All Assignments (ZIP)",
+      "path": "Namaste React All Asssigments.zip"
+    }
+  ]
+}
